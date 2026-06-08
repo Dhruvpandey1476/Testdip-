@@ -6,7 +6,8 @@ FROM node:18-alpine AS frontend-builder
 WORKDIR /build/frontend
 
 # Copy frontend files
-COPY frontend/package.json frontend/package-lock.json ./
+COPY frontend/package.json ./
+COPY frontend/package-lock.json* ./
 COPY frontend/vite.config.js ./
 COPY frontend/index.html ./
 COPY frontend/src ./src
