@@ -59,6 +59,7 @@ populate_*.py
 # Results & Output
 results/
 *.html
+!frontend/index.html
 *.json.backup
 
 # Deployment Files (not tracked)
