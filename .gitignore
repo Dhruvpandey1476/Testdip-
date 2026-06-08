@@ -1,0 +1,126 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# Large data files (not tracked, downloaded separately)
+data/arxiv_bulk/
+data/_cache/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Test Files (not tracked)
+test_*.py
+verify_*.py
+check_*.py
+fix_*.py
+gen_*.py
+populate_*.py
+
+# Results & Output
+results/
+*.html
+*.json.backup
+
+# Deployment Files (not tracked)
+DEPLOY.sh
+DEPLOY.bat
+DEPLOYMENT_*.md
+QUICK_DEPLOY*.md
+API_KEYS_*.md
+TESTING_SUMMARY.md
+WINNING_NARRATIVE.md
+ROUND2_*.md
+FINAL_SUBMISSION_*.md
+GITHUB_SUBMISSION_*.md
+HUGGINGFACE_DEPLOY.md
+PDF_REPORT_*.md
+BENCHMARK_RESULTS_*.md
+DELIVERY_MANIFEST.sh
+SOCIAL_MEDIA_TEMPLATES.md
+README_COMPREHENSIVE.md
+WINNING_NARRATIVE.md
+
+# Old Configuration
+render.yaml
+.rebuild.txt
+
+# Node/Frontend
+node_modules/
+frontend/dist/
+frontend/build/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Data & Artifacts
+data/faiss_index.pkl
+*.pkl
+*.db
+*.sqlite
+*.log
+logs/
+
+# TigerGraph/Graph Data
+*.gsql
+*.tgql
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Misc
+*.tmp
+.cache/
+temp/
+docs/
+
